@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+# Se i file di dati sono molto pesanti, puoi escluderli così:
+# dati.txt
+# correlazioni.txt
